@@ -1,0 +1,31 @@
+# ---- 個資與機密：絕對不要上傳 ----
+server/data/*.sqlite3*
+server/data/FIRST_LOGIN.txt
+server/data/settings.json
+firmware/LegGuardianR4/secrets.h
+firmware/LegGuardianR4/device_key.h
+server/data/device_key.txt
+server/data/tls/
+*.pem
+*.csv
+
+# ---- 可重建的快取／編譯產物 ----
+server/data/synthetic_features.npz
+__pycache__/
+*.pyc
+firmware/host_test/test_dsp
+.claude_commit_msg.txt
+server/data/ui_shots/
+server/data/ui_test/
+server/.pytest_cache/
+server/data/*.backup*
+
+# ---- 競賽／簡報素材（只留本機，不放進開源版本庫）----
+*.mp4
+*.mov
+*.jpeg
+*.jpg
+/*.pdf
+
+# ---- 本機備存：影片、照片、簡報與內部工作筆記（只留本機）----
+本機備存/

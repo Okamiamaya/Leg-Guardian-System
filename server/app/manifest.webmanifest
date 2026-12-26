@@ -1,0 +1,11 @@
+{
+  "name": "腿力守護者",
+  "short_name": "腿力守護者",
+  "description": "長者腿部肌電與起立動作監測",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f6f9",
+  "theme_color": "#0b7a8a",
+  "lang": "zh-Hant-TW",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

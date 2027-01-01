@@ -289,7 +289,7 @@ server/lg/     Protocol, signal processing, features, interpretation, storage, A
 server/app/    Browser application (PWA)
 server/tools/  Simulated device, model training, demo data, automated web tests
 server/tests/  Unit, API, security and firmware cross-validation tests
-docs/          Technical documents
+docs/          Technical report, including setup and contribution guides
 scripts/       GitHub sync tools
 ```
 
@@ -300,8 +300,8 @@ These documents are in Traditional Chinese.
 | Document | Contents |
 |---|---|
 | [Technical report](docs/技術報告.md) | Full design decisions, algorithms, parameter table, validation and limitations |
-| [Setup and user guide](docs/01_安裝與使用.md) | Wiring, firmware flashing, calibration, operation and FAQ |
-| [Contributing on GitHub](docs/05_GitHub協作.md) | How to contribute and report issues |
+| [Setup and user guide](docs/技術報告.md#附錄-c安裝與使用) | Wiring, firmware flashing, calibration, operation and FAQ |
+| [Contributing on GitHub](docs/技術報告.md#附錄-dgithub-協作) | How to contribute and report issues |
 | [Changelog](CHANGELOG.md) | Changes in each version |
 
 ## Statements
